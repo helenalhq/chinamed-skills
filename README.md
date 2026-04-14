@@ -1,4 +1,4 @@
-# chinamed-agent-skills
+# chinamed-skills
 
 Agent skills for ChinaMed medical travel services. Compatible with Claude Code, Cursor, Copilot, and 40+ AI coding agents via `npx skills`.
 
@@ -21,21 +21,21 @@ Initial consultation and hospital shortlisting for international patients consid
 Install all skills:
 
 ```bash
-npx skills add chinamed/chinamed-agent-skills
+npx skills add helenalhq/chinamed-skills
 ```
 
 Install a specific skill:
 
 ```bash
-npx skills add chinamed/chinamed-agent-skills --skill medical-record-translator
-npx skills add chinamed/chinamed-agent-skills --skill hospital-recommendation-report
-npx skills add chinamed/chinamed-agent-skills --skill china-medical-journey-assistant
+npx skills add helenalhq/chinamed-skills --skill medical-record-translator
+npx skills add helenalhq/chinamed-skills --skill hospital-recommendation-report
+npx skills add helenalhq/chinamed-skills --skill china-medical-journey-assistant
 ```
 
 Global install (Claude Code only):
 
 ```bash
-npx skills add chinamed/chinamed-agent-skills -a claude-code -g
+npx skills add helenalhq/chinamed-skills -a claude-code -g
 ```
 
 ## Requirements
