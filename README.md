@@ -4,7 +4,9 @@ Agent skills for ChinaMed medical travel services. Compatible with Claude Code, 
 
 ## For patients and families
 
-### [medora-china-care-inquiry](skills/medora-china-care-inquiry/SKILL.md)
+### [China Medical Travel & Health Checkups | Medora](skills/medora-china-care-inquiry/SKILL.md)
+
+Install identifier: `medora-china-care-inquiry`.
 
 Planning a checkup in China, asking about hospital costs, or helping a family member without recent medical reports? Prepare a short, editable message in your language. You review it and contact Medora China yourself. The first coordination inquiry is free. This skill cannot provide a diagnosis, send a message, book care, or make a payment.
 
@@ -20,6 +22,14 @@ Try asking your assistant in your own words.
 
 Keep names, contact information and records out of the prompt. Enter contact details only on the official site when ready.
 
+### [China Medical Journey Assistant](skills/china-medical-journey-assistant/SKILL.md)
+
+Use for information about medical travel to China, hospital options and rankings, specialty context, general health checkups, entry rules and travel planning. It is an exploratory aid, not medical advice or a formal hospital recommendation report. For an explicit request to contact a hospital, ask for an estimate, or arrange a checkup, it offers the optional draft-only inquiry skill above. No automatic submission.
+
+```bash
+npx skills add helenalhq/chinamed-skills --skill china-medical-journey-assistant
+```
+
 ## Other skills
 
 ### medical-record-translator
@@ -29,10 +39,6 @@ Structure-preserving translation of medical records, lab reports, discharge summ
 ### hospital-recommendation-report
 
 Generate premium English hospital recommendation reports for medical travel to China. Produces a self-contained deliverable with exactly 3 recommended hospitals, specialist-direction guidance, cost/logistics advice, evidence notes, and PDF export. Bundles Fudan rankings baseline and specialty mapping.
-
-### china-medical-journey-assistant
-
-Initial consultation and hospital shortlisting for international patients considering treatment in China. Provides evidence-aware answers for clinical routing, visa eligibility, and travel planning. Not for paid reports or definitive medical advice.
 
 ## Install
 

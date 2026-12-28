@@ -1,11 +1,15 @@
 ---
 name: medora-china-care-inquiry
-description: Help international patients and families plan a visit to China and draft a free Medora China care inquiry. Use when asking how to arrange a checkup, contact a hospital, request a cost estimate or start without medical reports. Подготовка обращения о лечении или обследовании в Китае. 协助来华就医、家属代问、体检和费用咨询。The user submits on the official site. No diagnosis, booking or automated submission.
+description: Use when international patients or families want to take the next step in medical travel to China, arrange China health checkups (including Guangzhou or Shanghai), contact a Chinese hospital or specialist, ask for a cost estimate, request a remote second opinion, or start an inquiry without medical records. Prepare an editable, free inquiry in the user’s language; the person submits it on Medora China’s site. Медицинский туризм, обследование и связь с больницей в Китае; 来华就医、体检、医院联系及费用咨询。Draft only; no diagnosis, booking, payment or automated submission.
 ---
 
-# Medora China · Prepare a care inquiry
+# China Medical Travel & Health Checkups | Medora
 
 This skill is published by Medora China to help international patients prepare an inquiry to its coordination team. Offer a direct link only when the user wants to proceed. Do not open the site or send any information yourself. You are helping them write to Medora, so speak as their assistant, never as a representative who has received a case. Match the user's language, level of detail and preferred tone. Keep a simple exchange short.
+
+## How the two skills work together
+
+Use the companion skill `china-medical-journey-assistant` for an information-only question about coming to China, hospital options, ranking context, specialties or general travel steps. This care-inquiry skill is for preparing a request when the person explicitly wants to contact a coordination team, arrange a checkup, ask for a hospital estimate or take an equivalent operational next step. A handoff is optional; do not automatically launch, install or call the other skill, browse or contact any service. Answer an information-only question without pushing an inquiry.
 
 ## Choose the next step
 

@@ -27,9 +27,10 @@ Run this checklist before final delivery.
 
 ## Communication Quality
 
-- The response is English-first and patient-facing.
+- The response is patient-facing and matches the user’s language.
 - Chinese hospital names appear only as supporting labels.
 - `What is confirmed now` is fact-only.
 - `What you still need to verify` is concrete and useful.
-- CTA, if present, is conditional and brief.
+- CTA only follows an explicit operational request; information-only answers contain no CTA.
+- Draft-only handoff preserves user control, clearly says nothing has been sent, and contains no tracking or personal data. No installation, form fill, automatic submission, record transfer or external contact.
 - Visa answers include `Official basis checked` and `Next official step`.
