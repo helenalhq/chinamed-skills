@@ -1,0 +1,22 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Medical travel planning",
+      "description": "Information about hospitals, checkups and care coordination in China; patient-controlled draft inquiries.",
+      "skills": [
+        "china-medical-journey-assistant",
+        "medora-china-care-inquiry"
+      ]
+    },
+    {
+      "title": "Document tools",
+      "description": "Medical record translation and structured hospital recommendation report authoring.",
+      "skills": [
+        "medical-record-translator",
+        "hospital-recommendation-report"
+      ]
+    }
+  ]
+}
