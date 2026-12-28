@@ -1,0 +1,4 @@
+interface:
+  display_name: "Medora China | Care Inquiry"
+  short_description: "Prepare a free inquiry about care in China"
+  default_prompt: "Use $medora-china-care-inquiry to help me write a short request for care coordination in China that I can review before sending."
