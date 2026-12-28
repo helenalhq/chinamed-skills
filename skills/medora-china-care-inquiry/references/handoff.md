@@ -1,6 +1,6 @@
 # Official handoff guide
 
-Choose **one** route. Match the links below exactly. No user-specific tracking, extra parameters, redirects or generated referral codes. Use the language of the request for the instructions.
+Choose **one** route. Match the links below exactly. Use plain links with no query parameters. Do not add identifiers or referral codes. Use the language of the request for the instructions.
 
 ## Email follow-up
 
@@ -8,9 +8,9 @@ Give the user the relevant link in a short sentence. They can paste their paragr
 
 | Page | Checkup | Unclear or mixed request |
 | --- | --- | --- |
-| [English](https://www.medorachina.com/contact?utm_source=medora_skill&utm_medium=agent#assessment) | Health Screening / Annual Physical | Not Sure Yet |
-| [Русский](https://www.medorachina.com/contact/ru?utm_source=medora_skill&utm_medium=agent#assessment) | Медицинский осмотр / Ежегодная проверка | Пока не уверен(а) |
-| [中文](https://www.medorachina.com/contact/zh?utm_source=medora_skill&utm_medium=agent#assessment) | 健康体检 / 年度筛查 | 还不确定 |
+| [English](https://www.medorachina.com/contact#assessment) | Health Screening / Annual Physical | Not Sure Yet |
+| [Русский](https://www.medorachina.com/contact/ru#assessment) | Медицинский осмотр / Ежегодная проверка | Пока не уверен(а) |
+| [中文](https://www.medorachina.com/contact/zh#assessment) | 健康体检 / 年度筛查 | 还不确定 |
 
 Other languages can use the default page with field guidance in their language. Only suggest Medical Treatment or Remote Second Opinion if requested. A service choice expresses interest. A clinician's review is separate.
 
