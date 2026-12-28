@@ -7,7 +7,9 @@ Run this checklist before final delivery.
 - The answer stays within initial consultation and shortlisting scope.
 - The answer does not drift into formal-report or price-quote behavior.
 
-## Recommendation Quality
+## Recommendation Quality (when a specialty route or shortlist is requested)
+
+Skip this section for general checkup, document, fee, appointment or travel information without a requested shortlist.
 
 - The specialty route is explicit.
 - The answer is marked provisional when the case is underspecified.

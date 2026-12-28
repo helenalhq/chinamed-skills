@@ -1,6 +1,6 @@
 # Optional handoff to Medora China
 
-This skill is informational. Do not offer a CTA for a neutral informational question, hospital comparison, or simple specialty-routing answer. Do not turn a general question into an intake interview.
+This skill is informational. Do not offer a CTA for a neutral informational question, hospital comparison, or simple specialty-routing answer. Do not turn a general question into an intake interview. A question about possible prices, availability, or turnaround is information-only unless the person explicitly asks for help contacting a hospital or coordination team.
 
 ## When to offer the companion
 
