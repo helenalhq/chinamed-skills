@@ -34,11 +34,11 @@ npx skills add helenalhq/chinamed-skills --skill china-medical-journey-assistant
 
 ### medical-record-translator
 
-Structure-preserving translation of medical records, lab reports, discharge summaries, and prescriptions. Chinese-first, original-preserving, and doctor-readable. Supports both text PDFs and scanned PDFs with vision-capable model routing. Outputs constrained Markdown with optional PDF export.
+Structure-preserving translation of explicitly authorized medical records and reports into a language selected by the user, with source text and block alignment. Discuss remote model processing before sharing sensitive data. Optional local PDF export uses restricted structural markup, blocks document-selected resources, and writes only to an explicitly chosen private destination.
 
 ### hospital-recommendation-report
 
-Generate premium English hospital recommendation reports for medical travel to China. Produces a self-contained deliverable with exactly 3 recommended hospitals, specialist-direction guidance, cost/logistics advice, evidence notes, and PDF export. Bundles Fudan rankings baseline and specialty mapping.
+Independent informational hospital research reports for medical travel to China, using public sources and a historical Fudan ranking baseline. Not a paid-order fulfillment tool, clinical opinion or booking service. The user chooses the report language and export format; the bundled local PDF renderer supports explicitly selected English. Optional private Markdown/PDF export never overwrites existing files or inserts promotional contact details.
 
 ## Install
 
@@ -65,7 +65,7 @@ npx skills add helenalhq/chinamed-skills -a claude-code -g
 ## Requirements
 
 - **medical-record-translator**: Python 3 with `markdown`, `weasyprint`, `pypdf` (see `skills/medical-record-translator/scripts/requirements-render.txt`)
-- **hospital-recommendation-report**: Python 3 with `reportlab` (for PDF export)
+- **hospital-recommendation-report**: Python 3 (local POSIX filesystem); optional `reportlab` for PDF export (see `skills/hospital-recommendation-report/requirements-pdf.txt`).
 
 ## License
 

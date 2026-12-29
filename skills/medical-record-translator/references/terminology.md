@@ -1,6 +1,6 @@
 # Medical Terminology Reference
 
-Common medical terminology translations for medical record translation.
+Optional English-to-Chinese reference for users who explicitly choose Chinese as the translation target. Do not force this glossary on other target languages or interpret clinical findings from it.
 
 ---
 
