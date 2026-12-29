@@ -6,23 +6,25 @@ The primary artifact is a structure-preserving, doctor-readable translation. It 
 
 - Emit blocks in source reading order.
 - Emit one translated block per source block and preserve the source anchor, such as `P2-B4`.
-- Chinese appears first. The original source text appears immediately below the Chinese for the same block.
+- Use the user-selected target language and preferred reading order (target first by default). Keep the source text immediately adjacent within the same anchored block. Chinese-first is available when the user chooses Chinese for a receiving clinician.
 - Do not add information-summary, terminology-reference, rewrite, or commentary sections to the primary artifact.
-- Only add a trailing `需重点核对项` section when clinically important low-confidence items remain after translation.
+- Only add a trailing review-items section (for example `需重点核对项` for a Chinese target) when clinically important low-confidence items remain after translation.
 
 ## Allowed Rendering Forms By Block Type
 
-- `title`: Heading line with anchor, Chinese first, original immediately below.
+- `title`: Heading line with anchor, target first by default, original immediately adjacent.
 - `paragraph`: Paragraph block preserving paragraph boundaries. Do not merge or split paragraphs.
 - `list`: List block preserving item count, order, and list nesting depth when present.
 - `key_value`: Stable structured table with consistent field/value columns. Do not rewrite field blocks as prose.
 - `table`: Table structure preserved. Markdown tables are allowed when they faithfully represent the grid.
-- `table`: Embedded HTML is allowed when Markdown tables cannot preserve merged cells, multi-line cells, or clinically important alignment.
+- `table`: Use only explicit balanced structural HTML when Markdown tables cannot preserve merged cells, multi-line cells, or clinically important alignment. Allowed structure includes headings, paragraphs, lists, tables, caption/thead/tbody/tfoot/tr/th/td and simple inline formatting such as strong/em/mark/br. Only integer colspan/rowspan 1–100 are allowed for cells (ordered-list start 1–10000). Do not add links, images, styles, scripts, SVG, iframe, embedded objects, comments or other resource-bearing markup. Represent meaningful literal markup as escaped text; never fetch assets. If the renderer refuses unsupported markup, repair the structure without dropping clinical facts and do not use another unrestricted renderer.
 - `signature`: Short structured block or small table that preserves signatory and date relationships.
 - `header_footer`: Compact block preserving the header/footer text near its anchor.
 - `image_adjacent_text`: Local paired block that keeps the text with the relevant nearby image context.
 
 ## Rendering Examples
+
+The examples below are fictional and show a Chinese target selected by the user. Adapt labels, review section and language order to the actual chosen target.
 
 ### Paragraph Block
 
@@ -41,8 +43,8 @@ The patient had recurrent fever for 3 days, with a peak temperature of 38.6°C, 
 ### [P1-B2] key_value
 | 字段 | 中文 | 原文 |
 | --- | --- | --- |
-| 姓名 | 王某 | Wang, XX |
-| 出生日期 | 1982-04-17 | 1982-04-17 |
+| 姓名 | 虚构示例 | Fictional Example |
+| 日期 | 2000-01-01 | 2000-01-01 |
 | 入院诊断 | 社区获得性肺炎 | Community-acquired pneumonia |
 ```
 

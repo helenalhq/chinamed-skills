@@ -1,4 +1,4 @@
-# Medical Record Translation Structural Smoke Test
+# Fictional Medical Record Translation Structural Smoke Test
 
 ### [P1-B1] title
 中文：
