@@ -34,7 +34,7 @@ npx skills add helenalhq/chinamed-skills --skill china-medical-journey-assistant
 
 ### medical-record-translator
 
-Structure-preserving translation of explicitly authorized medical records and reports into a language selected by the user, with source text and block alignment. Discuss remote model processing before sharing sensitive data. Optional local PDF export uses restricted structural markup, blocks document-selected resources, and writes only to an explicitly chosen private destination.
+Text-only medical translation in the language selected by the user. Preserves source text, aligned blocks, clinical details, lists and Markdown tables using only text explicitly provided for translation. No PDF/OCR rendering or export, executable files, local file access, or external submission workflow. The output is a reference translation for human review, not a clinical opinion or certified translation.
 
 ### hospital-recommendation-report
 
@@ -64,7 +64,7 @@ npx skills add helenalhq/chinamed-skills -a claude-code -g
 
 ## Requirements
 
-- **medical-record-translator**: Python 3 with `markdown`, `weasyprint`, `pypdf` (see `skills/medical-record-translator/scripts/requirements-render.txt`)
+- **medical-record-translator**: no executable dependencies; text-only skill resources.
 - **hospital-recommendation-report**: Python 3 (local POSIX filesystem); optional `reportlab` for PDF export (see `skills/hospital-recommendation-report/requirements-pdf.txt`).
 
 ## License

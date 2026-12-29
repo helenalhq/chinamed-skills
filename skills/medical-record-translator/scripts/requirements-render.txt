@@ -1,6 +1,0 @@
-# Security-fixed versions verified against upstream releases and advisories 2026-12-29.
-Markdown==3.11.5
-pydyf==0.13.0
-pypdf==7.4.2
-weasyprint==70.0
-Pillow==13.0.0  # Upstream advisory CVE-2026-137940, no fixed release; no image input accepted.
